@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1755763546756,
+    "title": "One Piece",
+    "desc": "Luffy va ekipaji",
+    "haqida": "Ongoing",
+    "img": "/uploads/1756012545384_onepiece.jpg",
+    "video": {
+      "qism1": "/uploads/1756012556097_Naruto Shippuden_qism1.mp4",
+      "qism2": "/uploads/1756044938572_Naruto Shippuden_qism1.mp4"
+    },
+    "status": "premium"
+  },
+  {
+    "id": 1755767001111,
+    "title": "Naruto Shippuden",
+    "desc": "Naruto Hokage bo‘lish yo‘lida",
+    "haqida": "Ongoing",
+    "img": "/uploads/1755964492835_naruto shippunden.jpg",
+    "video": {
+      "qism1": "/uploads/1756027915934_Naruto Shippuden_qism1.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755767102222,
+    "title": "Attack on Titan",
+    "desc": "Eren va Titanlarga qarshi jang",
+    "haqida": "Hamma-Animelar",
+    "img": "/uploads/1755779913776_titanhujumi.jpg",
+    "video": {
+      "qism1": "/uploads/1755767102224_aot_ep1.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755767203333,
+    "title": "Jujutsu Kaisen",
+    "desc": "Itadori va qarg‘ishlar",
+    "haqida": "Ongoing",
+    "img": "/uploads/1755779968808_jujutsu kaisen.jpg",
+    "video": {
+      "qism1": "/uploads/1755767203335_jjk_ep1.mp4",
+      "qism2": "/uploads/1755767203336_jjk_ep2.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755767304444,
+    "title": "Your Name",
+    "desc": "Romantik anime film",
+    "haqida": "Anime-Filmlar",
+    "img": "/uploads/1755780151375_you.jpg",
+    "video": {}
+  },
+  {
+    "id": 1755767405555,
+    "title": "Spirited Away",
+    "desc": "Miyazaki klassik filmi",
+    "haqida": "Anime-Filmlar",
+    "img": "/uploads/1755780229544_spirited.png",
+    "video": {}
+  },
+  {
+    "id": 1755767506666,
+    "title": "Bleach TYBW",
+    "desc": "Ichigo va qudratli janglar",
+    "haqida": "Ongoing",
+    "img": "/uploads/1755780280864_bleach.jpg",
+    "video": {
+      "qism1": "/uploads/1755767506668_bleach_ep1.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755767607777,
+    "title": "Dragon Ball Super",
+    "desc": "Goku Ultra Instinct",
+    "haqida": "Yakunlangan",
+    "img": "/uploads/1755780325630_dragon.jpg",
+    "video": {
+      "qism1": "/uploads/1755767607779_dbs_ep1.mp4",
+      "qism2": "/uploads/1755767607780_dbs_ep2.mp4"
+    }
+  },
+  {
+    "id": 1755767708888,
+    "title": "Tokyo Ghoul",
+    "desc": "Kaneki va ghoul dunyosi",
+    "haqida": "Ongoing",
+    "img": "/uploads/1755780391120_tokyo guli.jpg",
+    "video": {
+      "qism1": "/uploads/1755767708890_tg_ep1.mp4"
+    },
+    "status": "premium"
+  },
+  {
+    "id": 1755767809999,
+    "title": "Fullmetal Alchemist",
+    "desc": "Elric aka-uka sarguzashtlari",
+    "haqida": "Yakunlangan",
+    "img": "/uploads/1755780444168_Fullmetal_Alchemist_Brotherhood_key_visual.png",
+    "video": {
+      "qism1": "/uploads/1755767809991_fma_ep1.mp4"
+    }
+  },
+  {
+    "id": 1755794255218,
+    "title": "✨ Mikadono xonadonining go'zallari✨",
+    "desc": "teuury",
+    "haqida": "Ongoing",
+    "status": "premium",
+    "img": "/uploads/1755794255217_mikadona.jpg",
+    "video": {}
+  },
+  {
+    "id": 1755768001111,
+    "title": "Demon Slayer",
+    "desc": "Tanjiro va qahramonlar",
+    "haqida": "Ongoing",
+    "img": "/uploads/1755884305632_demonslayer.jpg",
+    "video": {
+      "qism1": "/uploads/ds_ep1.mp4",
+      "qism2": "/uploads/ds_ep2.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755768003333,
+    "title": "One Punch Man",
+    "desc": "Saitama super qahramon",
+    "haqida": "Yakunlangan",
+    "img": "/uploads/1755973941329_one punch man.jpg",
+    "video": {
+      "qism1": "/uploads/opm_ep1.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755768004444,
+    "title": "Death Note",
+    "desc": "Light va Ryuk",
+    "haqida": "Carusel",
+    "img": "/uploads/1755973824603_death note.avif",
+    "video": {
+      "qism1": "/uploads/dn_ep1.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755768005555,
+    "title": "Black Clover",
+    "desc": "Asta va sehrgarlar",
+    "haqida": "Carusel",
+    "img": "/uploads/1755973699954_black clover.jpeg",
+    "video": {
+      "qism1": "/uploads/bc_ep1.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755768006666,
+    "title": "Fairy Tail",
+    "desc": "Natsu va jamoa",
+    "haqida": "Carusel",
+    "img": "/uploads/1755973606906_fairy tail.png",
+    "video": {
+      "qism1": "/uploads/ft_ep1.mp4",
+      "qism2": "/uploads/ft_ep2.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755768007777,
+    "title": "Sword Art Online",
+    "desc": "VR o‘yin sarguzashtlari",
+    "haqida": "Carusel",
+    "img": "/uploads/1755973501506_sword.jpg",
+    "video": {
+      "qism1": "/uploads/sao_ep1.mp4"
+    },
+    "status": "free"
+  },
+  {
+    "id": 1755768008888,
+    "title": "Re:Zero",
+    "desc": "Subaru va qaytish voqeasi",
+    "haqida": "Carusel",
+    "img": "/uploads/1755973408015_zero.jpg",
+    "video": {
+      "qism1": "/uploads/rz_ep1.mp4"
+    },
+    "status": "free"
+  }
+]
